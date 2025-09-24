@@ -31,14 +31,14 @@
 ---
 
 ## 📊 GitHub Stats
-![Keerthi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Keerthana-S324&show_icons=true&theme=tokyonight)  
+![Keerthi's GitHub stats](https://github-readme-stats.vercel.app/api?username=keerthana-S324&show_icons=true&theme=tokyonight)  
 
 ---
 
 ## 📫 How to reach me
 - Email: **gkeerthi341@gmail.com**  
 - LinkedIn: [https://www.linkedin.com/in/keerthana-g-5b8141293?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app](#)  
-- GitHub: [Keerthana-S324](https://github.com/Keerthana-S324)
+- GitHub: [keerthana-S324](https://github.com/keerthana-S324)
 
 ---
 
